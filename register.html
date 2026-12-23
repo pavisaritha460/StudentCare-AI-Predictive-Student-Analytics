@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>Register - StudentCare AI</title>
+    <link rel="stylesheet"
+        href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>StudentCare AI</h1>
+        <h2>Create Account</h2>
+        <p>
+            Register to access the Student Dropout
+            Prediction System
+        </p>
+        <form id="registerForm">
+            <input
+                type="text"
+                id="registerName"
+                placeholder="Full Name"
+                required
+            >
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Email Address"
+                required
+            >
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Password"
+                required
+            >
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required
+            >
+            <button type="submit">
+                Create Account
+            </button>
+        </form>
+        <p id="registerMessage"></p>
+        <p class="account-link">
+            Already have an account?
+            <a href="login.html">
+                Login
+            </a>
+        </p>
+    </div>
+    <script src="js/auth.js"></script>
+</body>
+</html>
